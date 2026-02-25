@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Sagres.uneb</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background: linear-gradient(135deg,#002147,#0056b3);
+    color:white;
+}
+
+header{
+    background:#001530;
+    padding:20px;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.container{
+    width:300px;
+    margin:100px auto;
+    background:rgba(0,0,0,0.4);
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+.painel{
+    display:none;
+    width:400px;
+    margin:80px auto;
+    background:rgba(0,0,0,0.4);
+    padding:30px;
+    border-radius:10px;
+}
+
+.item{
+    padding:15px;
+    margin:10px 0;
+    background:#003366;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.item:hover{
+    background:#004c99;
+}
+
+.cadeado{
+    float:right;
+}
+</style>
+</head>
+
+<body>
+
+<header>Sagres.uneb</header>
+
+<div class="container" id="loginBox">
+    <h2>Login</h2>
+    <input type="text" id="login" placeholder="Login">
+    <input type="password" id="senha" placeholder="Senha">
+    <button onclick="entrar()">Entrar</button>
+    <p id="erro" style="color:red;"></p>
+</div>
+
+<div class="painel" id="painel">
+    <h2>Painel do Aluno</h2>
+
+    <div class="item">Histórico <span class="cadeado">🔒</span></div>
+    <div class="item">Professores <span class="cadeado">🔒</span></div>
+    <div class="item">Acadêmico <span class="cadeado">🔒</span></div>
+    <div class="item" onclick="baixarArquivo()">Testes</div>
+
+</div>
+
+<script>
+function entrar(){
+    var login = document.getElementById("login").value;
+    var senha = document.getElementById("senha").value;
+
+    if(login === "rafaeel.neiva@hotmail.com" && senha === "03170767526"){
+        document.getElementById("loginBox").style.display = "none";
+        document.getElementById("painel").style.display = "block";
+    }else{
+        document.getElementById("erro").innerText = "Login ou senha incorretos.";
+    }
+}
+
+function baixarArquivo(){
+    var link = document.createElement("a");
+    link.href = "teste.html";      // arquivo que você enviou
+    link.download = "teste.html";  // nome que será baixado
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+}
+</script>
+
+</body>
+</html>

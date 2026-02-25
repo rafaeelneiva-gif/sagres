@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Universidade do Estado da Bahia</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 30px;
+            background-color: rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        h2 {
+            margin-top: 5px;
+            font-weight: normal;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: #ffcc00;
+            color: black;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ffaa00;
+        }
+
+        .resultado {
+            display: none;
+            margin-top: 30px;
+            padding: 20px;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 10px;
+        }
+
+        footer {
+            padding: 20px;
+            background-color: rgba(0,0,0,0.3);
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Universidade do Estado da Bahia</h1>
+</header>
+
+<section>
+    <h2>Relatório Oficial de Avaliação Cognitiva</h2>
+    <p><strong>Aluno:</strong> Rafael Neiva Cruz</p>
+
+    <button onclick="mostrarResultado()">Ver Resultado do Teste de QI</button>
+
+    <div class="resultado" id="resultado">
+        <p><strong>Data da Avaliação:</strong> 15 de março de 2012</p>
+        <p><strong>Resultado Obtido:</strong> 132 pontos</p>
+        <p><strong>Classificação:</strong> Muito Superior</p>
+        <p>Desempenho significativamente acima da média populacional.</p>
+    </div>
+</section>
+
+<footer>
+    © 2012 - Universidade do Estado da Bahia
+</footer>
+
+<script>
+    function mostrarResultado() {
+        document.getElementById("resultado").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
